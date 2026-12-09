@@ -1,0 +1,7 @@
+{
+    "files.exclude": {
+        ".codepen-sync.json": true,
+        ".codepen-status.json": true,
+        ".vscode": true
+    }
+}
